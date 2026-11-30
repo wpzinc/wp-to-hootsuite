@@ -5,7 +5,7 @@ Tags: social media automation, auto post, hootsuite, social media scheduler, aut
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.1.8
+Stable tag: 3.1.9
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -21,7 +21,7 @@ This plugin eliminates repetitive social media posting by automatically adding y
 
 **Automatic Social Media Publishing** - Set it once and your content automatically shares to social media when published or updated.
 
-**Compatible Social Networks** - Auto post to Facebook Pages, Twitter (X), LinkedIn, Threads, Pinterest and Bluesky.
+**Compatible Social Networks** - Auto post to Facebook Pages, Twitter (X), LinkedIn, Threads and TikTok.
 
 **Dynamic Content Templates** - Customize each social media post using template tags that pull your post title, excerpt, content, featured image, categories, tags, and custom fields.
 
@@ -46,7 +46,7 @@ Don't have a Hootsuite account? [Sign up for free](https://join.Hootsuite.com/wp
 
 **Instagram & Pinterest** (Pro) - Direct posting to Instagram Business Profiles (Feed and Stories) and Pinterest Boards available in [Pro version](https://www.wpzinc.com/plugins/wordpress-to-Hootsuite-pro/).
 
-**Additional Networks** - Threads, Google Business Profile, Mastodon, Bluesky, and TikTok support included.
+**Additional Networks** - Threads and TikTok support included.
 
 === Dynamic Template Tags for Customized Posts ===
 
@@ -151,6 +151,14 @@ We **never** store any information on our web site or API during this process.
 4. Post-level Logging.
 
 == Changelog ==
+
+= 3.1.9 (2026-11-30) =
+* Fix: Notices: PHP 8.2+ deprecation notice "Automatic conversion of false to array is deprecated"
+* Fix: Readme: Only list social networks supported by the free version
+* Fix: Logs: Only save this Plugin's Log Entries per Page screen option, as a number
+* Fix: Settings: Only save Status settings for supported Post Types
+* Fix: Import & Export: ZIP exports are created in the temporary folder, and contain export.json, so they can be imported
+* Fix: Import & Export: Read settings from an imported ZIP file without extracting it
 
 = 3.1.8 (2026-11-20) =
 * Fix: Security: Check the user can edit the Post before viewing or clearing its Log, and can access the Plugin's settings before saving them
