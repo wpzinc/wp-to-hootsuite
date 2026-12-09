@@ -1059,7 +1059,8 @@ class Hootsuite_API {
 		$response  = curl_exec( $ch );
 		$http_code = curl_getinfo( $ch, CURLINFO_HTTP_CODE );
 		$error     = curl_error( $ch );
-		curl_close( $ch );
+
+		// No curl_close(); the handle is freed when $ch goes out of scope, and curl_close() is a no-op since PHP 8.0 and deprecated in 8.5.
 
 		// phpcs:enable
 
