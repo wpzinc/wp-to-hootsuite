@@ -154,6 +154,7 @@ We **never** store any information on our web site or API during this process.
 
 = 3.2.0 (2026-12-09) =
 * Added: WordPress 7.2 compatibility
+* Fix: PHP 8.5 deprecation notice for curl_close()
 
 = 3.1.9 (2026-11-30) =
 * Fix: Notices: PHP 8.2+ deprecation notice "Automatic conversion of false to array is deprecated"
