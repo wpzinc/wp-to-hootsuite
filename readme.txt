@@ -3,9 +3,9 @@ Contributors: n7studios,wpzinc
 Donate link: https://www.wpzinc.com/plugins/wordpress-to-hootsuite-pro
 Tags: social media automation, auto post, hootsuite, social media scheduler, auto publish
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.1.9
+Stable tag: 3.2.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -151,6 +151,9 @@ We **never** store any information on our web site or API during this process.
 4. Post-level Logging.
 
 == Changelog ==
+
+= 3.2.0 (2026-12-09) =
+* Added: WordPress 7.2 compatibility
 
 = 3.1.9 (2026-11-30) =
 * Fix: Notices: PHP 8.2+ deprecation notice "Automatic conversion of false to array is deprecated"
